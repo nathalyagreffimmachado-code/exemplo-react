@@ -1,6 +1,8 @@
 import './style.css'
 function List () {
-return (
+  
+  return (
+
     <section>
   <h2 id="exemplo-h2.">seção de listas </h2>
     <h3>lista não ordenada</h3>
@@ -20,3 +22,5 @@ return (
 </section>
 )
 }
+
+export default List

@@ -1,16 +1,176 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Algoritmo "Funcionarios"
 
-Currently, two official plugins are available:
+ 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+var
 
-## React Compiler
+   funcionarios : vetor[1..10,1..4] de caractere
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+   opcao, i : inteiro
 
-## Expanding the ESLint configuration
+   nomeBusca : caractere
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   encontrado : logico
+
+ 
+
+inicio
+
+ 
+
+repita
+
+ 
+
+   escreval("===== MENU =====")
+
+   escreval("1 - Cadastrar funcionarios")
+
+   escreval("2 - Pesquisar funcionario pelo nome")
+
+   escreval("3 - Exibir todos os funcionarios")
+
+   escreval("4 - Sair")
+
+   escreva("Escolha uma opcao: ")
+
+   leia(opcao)
+
+ 
+
+   escolha opcao
+
+ 
+
+      caso 1
+
+         para i de 1 ate 10 faca
+
+            escreval("")
+
+            escreval("Funcionario ", i)
+
+ 
+
+            escreva("Nome: ")
+
+            leia(funcionarios[i,1])
+
+ 
+
+            escreva("Cargo: ")
+
+            leia(funcionarios[i,2])
+
+ 
+
+            escreva("Salario: ")
+
+            leia(funcionarios[i,3])
+
+ 
+
+            escreva("Data de admissao: ")
+
+            leia(funcionarios[i,4])
+
+         fimpara
+
+ 
+
+      caso 2
+
+         escreva("Digite o nome do funcionario: ")
+
+         leia(nomeBusca)
+
+ 
+
+         encontrado <- falso
+
+ 
+
+         para i de 1 ate 10 faca
+
+            se funcionarios[i,1] = nomeBusca entao
+
+               escreval("")
+
+               escreval("Funcionario encontrado!")
+
+               escreval("Nome: ", funcionarios[i,1])
+
+               escreval("Cargo: ", funcionarios[i,2])
+
+               escreval("Salario: ", funcionarios[i,3])
+
+               escreval("Data de admissao: ", funcionarios[i,4])
+
+ 
+
+               encontrado <- verdadeiro
+
+            fimse
+
+         fimpara
+
+ 
+
+         se encontrado = falso entao
+
+            escreval("Funcionario nao encontrado.")
+
+         fimse
+
+ 
+
+      caso 3
+
+         escreval("")
+
+         escreval("===== LISTA DE FUNCIONARIOS =====")
+
+ 
+
+         para i de 1 ate 10 faca
+
+            escreval("")
+
+            escreval("Funcionario ", i)
+
+            escreval("Nome: ", funcionarios[i,1])
+
+            escreval("Cargo: ", funcionarios[i,2])
+
+            escreval("Salario: ", funcionarios[i,3])
+
+            escreval("Data de admissao: ", funcionarios[i,4])
+
+         fimpara
+
+ 
+
+      caso 4
+
+         escreval("Programa encerrado.")
+
+ 
+
+      outrocaso
+
+         escreval("Opcao invalida!")
+
+ 
+
+   fimescolha
+
+ 
+
+ate opcao = 4
+
+ 
+
+fimalgoritmo
+
+

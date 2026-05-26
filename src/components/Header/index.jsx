@@ -2,7 +2,7 @@ import './style.css'
 function Header () {
     return (
       <header>
-<h1>tatafodinha</h1>
+ <h1>Tata<span>lovers</span></h1>
       </header>  
     )
 }
